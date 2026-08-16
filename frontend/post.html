@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Post - MyBlog</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            MyBlog
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="createpost.html">Create Post</a>
+            <a href="login.html">Login</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Blog Post -->
+<main class="post-container">
+
+    <article class="single-post">
+
+        <div id="postContainer">
+
+            <p>Loading post...</p>
+
+        </div>
+
+
+        <!-- Post Actions -->
+        <div class="post-actions">
+
+            <a href="#" id="editPostBtn" class="btn">
+                Edit Post
+            </a>
+
+            <button id="deletePostBtn" class="delete-btn">
+                Delete Post `
+            </button>
+
+        </div>
+
+    </article>
+
+
+    <!-- Comments -->
+    <!-- Comments -->
+<section class="comments-section">
+
+    <h2>Comments</h2>
+
+    <!-- Comment Form -->
+    <form id="commentForm" class="comment-form">
+
+        <div class="form-group">
+
+            <label for="comment">
+                Leave a Comment
+            </label>
+
+            <textarea
+                id="comment"
+                name="comment"
+                rows="5"
+                placeholder="Write your comment..."
+                required
+            ></textarea>
+
+        </div>
+
+        <button
+            type="submit"
+            class="btn">
+            Post Comment
+        </button>
+
+    </form>
+
+
+    <!-- Existing Comments -->
+    <div class="comments-list">
+
+        <p>No comments yet.</p>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+
+    <p>
+        © 2026 MyBlog. All rights reserved.
+    </p>
+
+</footer>
+
+<script src="js/posts.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Blog</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            MyBlog
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="createpost.html" id="createPostLink">
+            Create Post
+            </a>
+
+            <a href="login.html" id="loginLink">
+                Login
+            </a>
+
+            <a href="register.html" id="registerLink">
+                Register
+            </a>
+
+            <a href="#" id="logoutBtn">
+                Logout
+            </a>
+
+        </div>
+        
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to MyBlog</h1>
+
+        <p>
+            Discover interesting stories, ideas and experiences.
+        </p>
+
+        <a href="create-post.html" class="btn">
+            Create a Post
+        </a>
+    </section>
+
+
+    <!-- Blog Posts -->
+    <main class="container">
+
+        <h2>Latest Posts</h2>
+
+        <div class="posts" id="postsContainer">
+
+            <p>Loading posts...</p>
+
+        </div>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyBlog. All rights reserved.</p>
+    </footer>
+<script src="js/posts.js"></script>
+<script src="js/auth.js"></script>
+</body>
+
+</html>

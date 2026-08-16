@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Post - MyBlog</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            MyBlog
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="createpost.html">Create Post</a>
+            <a href="login.html">Login</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Create Post Form -->
+    <main class="auth-container">
+
+        <div class="auth-card post-form-card">
+
+            <h1>Create a New Post</h1>
+
+            <p class="auth-subtitle">
+                Share your thoughts with the MyBlog community.
+            </p>
+
+
+            <form id="createPostForm">
+
+                <!-- Post Title -->
+                <div class="form-group">
+
+                    <label for="title">
+                        Post Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="Enter your post title"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Post Content -->
+                <div class="form-group">
+
+                    <label for="content">
+                        Content
+                    </label>
+
+                    <textarea
+                        id="content"
+                        name="content"
+                        rows="12"
+                        placeholder="Write your blog post here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Publish Button -->
+                <button
+                    type="submit"
+                    class="btn auth-btn">
+                    Publish Post
+                </button>
+
+            </form>
+
+
+            <!-- Back -->
+            <p class="auth-footer">
+                <a href="index.html">
+                    ← Back to Home
+                </a>
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 MyBlog. All rights reserved.
+        </p>
+
+    </footer>
+
+<script src="js/posts.js"></script>
+</body>
+
+</html>
