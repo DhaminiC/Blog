@@ -19,7 +19,6 @@ app.use("/api/auth", authRoutes);
 app.use("/api/posts", postRoutes);
 app.use("/api/comments", commentRoutes);
 
-
 // Test API
 app.get("/", (req, res) => {
     res.json({
@@ -57,10 +56,9 @@ app.get("/api/test-db", async (req, res) => {
 // Start server
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
+app.listen(PORT,"0.0.0.0",() => {
 
     console.log(
-        `Server running on http://localhost:${PORT}`
+        `Server running on port ${PORT}`
     );
-
 });
