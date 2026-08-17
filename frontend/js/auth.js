@@ -32,7 +32,7 @@ if (registerForm) {
         try {
 
             const response = await fetch(
-                "https://blog-backend-3608.onrender.com/api/auth/register",
+                "https://blog-backend-3e08.onrender.com/api/auth/register",
                 {
                     method: "POST",
 
@@ -93,7 +93,7 @@ if (loginForm) {
         try {
 
             const response = await fetch(
-                "https://blog-backend-3608.onrender.com/api/auth/login",
+                "https://blog-backend-3e08.onrender.com/api/auth/login",
                 {
                     method: "POST",
 
