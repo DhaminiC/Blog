@@ -23,7 +23,7 @@ if (createPostForm) {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/posts",
+                "https://blog-backend-3608.onrender.com/api/posts",
                 {
                     method: "POST",
 
@@ -72,7 +72,7 @@ if (postsContainer) {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/api/posts"
+                "https://blog-backend-3608.onrender.com/api/posts"
             );
 
             const posts = await response.json();
@@ -152,7 +152,7 @@ if (postContainer) {
         try {
 
             const response = await fetch(
-                `http://localhost:5000/api/posts/${postId}`
+                `https://blog-backend-3608.onrender.com/api/posts/${postId}`
             );
 
             const post = await response.json();
@@ -244,7 +244,7 @@ if (commentForm) {
         try {
 
             const response = await fetch(
-                `http://localhost:5000/api/comments/${postId}`,
+                `https://blog-backend-3608.onrender.com/api/comments/${postId}`,
                 {
                     method: "POST",
 
@@ -300,7 +300,7 @@ async function loadComments() {
     try {
 
         const response = await fetch(
-            `http://localhost:5000/api/comments/${postId}`
+            `https://blog-backend-3608.onrender.com/api/comments/${postId}`
         );
 
         const comments = await response.json();
@@ -391,7 +391,7 @@ if (editPostForm) {
         try {
 
             const response = await fetch(
-                `http://localhost:5000/api/posts/${postId}`
+                `https://blog-backend-3608.onrender.com/api/posts/${postId}`
             );
 
             const post = await response.json();
@@ -439,7 +439,7 @@ if (editPostForm) {
         try {
 
             const response = await fetch(
-                `http://localhost:5000/api/posts/${postId}`,
+                `https://blog-backend-3608.onrender.com/api/posts/${postId}`,
                 {
                     method: "PUT",
 
@@ -505,7 +505,7 @@ if (deletePostBtn) {
         try {
 
             const response = await fetch(
-                `http://localhost:5000/api/posts/${postId}`,
+                `https://blog-backend-3608.onrender.com/api/posts/${postId}`,
                 {
                     method: "DELETE",
 
